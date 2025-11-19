@@ -1,0 +1,31 @@
+History of Artificial Intelligence
+
+Introduction:
+Artificial Intelligence ka safar 1950s se shuru hota hai. Pehle AI rule-based systems par depend karti thi. Aaj AI deep learning aur agentic models tak pahunch chuki hai. Is assignment me AI ka poora evolution detail me explain kiya gaya hai.
+
+1. Early Foundations (1940s–1950s)
+Alan Turing ne intelligent machines ka concept introduce kiya. Unhon ne Turing Test propose kiya. Pehli computers aur cybernetics ne AI ka base create kiya.
+
+2. Birth of AI (1956)
+1956 me Dartmouth Conference hui jahan John McCarthy ne “Artificial Intelligence” ka lafz introduce kiya. Researchers ka aim machine reasoning ko human thinking ke qareeb liana tha.
+
+3. Symbolic AI / GOFAI (1950s–1970s)
+Is dour me AI rule-based aur logical thi. Programs jaise Logic Theorist aur General Problem Solver mashhoor thay. Lekin inki sab se badi kamzori learning ka na hona tha.
+
+4. Machine Learning (1990s)
+1990s me AI rules se data-driven approach par convert ho gayi. Decision trees, SVMs aur Random Forests jaisi techniques popular hui. AI statistical ho gayi aur better predictions dene lagi.
+
+5. Deep Learning (2010s)
+Deep learning ka revival big data aur GPUs ki wajah se hua. 2012 me AlexNet ne computer vision me revolution laya. GANs aur AlphaGo ne AI ki capabilities ko next level par pohcha diya.
+
+6. Large Language Models (LLMs)
+LLMs transformer architecture use karte hain. Yeh text ko tokens me tod kar unke relations samajhte hain aur phir next word predict karte hain. In models ki training trillions of words par hoti hai.
+
+7. Key Breakthroughs
+Transformer (2017), self-supervised learning, RLHF, aur fast GPUs ne modern LLMs ko mumkin banaya.
+
+8. Agentic AI
+Agentic AI wo systems hain jo khud se plan kar sakte hain, tools use kar sakte hain aur workflows complete kar sakte hain. Yeh AI ka future direction hai.
+
+Conclusion:
+AI ka safar symbolic AI se shuru hua, machine learning aur deep learning ne is field ko mature kiya, aur aaj LLMs aur agentic AI naye possibilities ko unlock kar rahe hain.
